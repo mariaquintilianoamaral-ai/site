@@ -1,0 +1,776 @@
+/* ===========================
+   RESET E CONFIGURAÇÕES GERAIS
+=========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    scroll-behavior:smooth;
+}
+
+:root{
+    --vermelho:#c00000;
+    --vermelho-claro:#ff1f1f;
+    --preto:#0f0f0f;
+    --preto2:#1b1b1b;
+    --cinza:#2c2c2c;
+    --branco:#ffffff;
+    --dourado:#ffd700;
+}
+
+body{
+    font-family:'Montserrat',sans-serif;
+    background:var(--preto);
+    color:var(--branco);
+    line-height:1.7;
+}
+
+/* ===========================
+   CABEÇALHO
+=========================== */
+
+header{
+    position:fixed;
+    width:100%;
+    top:0;
+    left:0;
+    background:rgba(0,0,0,.90);
+    z-index:1000;
+    backdrop-filter:blur(8px);
+    box-shadow:0 3px 10px rgba(0,0,0,.5);
+}
+
+nav{
+    width:90%;
+    max-width:1300px;
+    margin:auto;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:18px 0;
+}
+
+nav h1{
+    color:var(--vermelho-claro);
+    font-size:32px;
+    font-weight:800;
+    letter-spacing:3px;
+}
+
+nav ul{
+    list-style:none;
+    display:flex;
+    gap:28px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    transition:.3s;
+    font-weight:600;
+}
+
+nav a:hover{
+    color:var(--dourado);
+}
+
+/* ===========================
+   BANNER
+=========================== */
+
+.banner{
+
+    background:
+    linear-gradient(rgba(0,0,0,.70),
+    rgba(0,0,0,.70)),
+    url("https://images.unsplash.com/photo-1517466787929-bc90951d0974?auto=format&fit=crop&w=1600&q=80");
+
+    background-size:cover;
+    background-position:center;
+    background-attachment:fixed;
+
+    height:100vh;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    text-align:center;
+
+}
+
+.overlay{
+
+    width:90%;
+    max-width:900px;
+
+}
+
+.banner h2{
+
+    font-size:65px;
+
+    margin-bottom:20px;
+
+    color:white;
+
+    text-shadow:4px 4px 15px black;
+
+}
+
+.banner p{
+
+    font-size:22px;
+
+    margin-bottom:35px;
+
+}
+
+/* ===========================
+   BOTÃO
+=========================== */
+
+.btn{
+
+    display:inline-block;
+
+    background:var(--vermelho);
+
+    color:white;
+
+    padding:15px 35px;
+
+    border-radius:50px;
+
+    text-decoration:none;
+
+    font-weight:700;
+
+    transition:.3s;
+
+}
+
+.btn:hover{
+
+    background:var(--dourado);
+
+    color:black;
+
+    transform:translateY(-5px);
+
+}
+
+/* ===========================
+   CONTAINER
+=========================== */
+
+.container{
+
+    width:90%;
+
+    max-width:1200px;
+
+    margin:auto;
+
+    padding:90px 0;
+
+}
+
+/* ===========================
+   TÍTULOS
+=========================== */
+
+section h2{
+
+    text-align:center;
+
+    color:var(--vermelho-claro);
+
+    margin-bottom:45px;
+
+    font-size:42px;
+
+}
+
+/* ===========================
+   SOBRE
+=========================== */
+
+.sobre{
+
+    background:var(--preto2);
+
+}
+
+.sobre p{
+
+    margin-bottom:25px;
+
+    font-size:19px;
+
+    text-align:justify;
+
+}
+
+/* ===========================
+   HISTÓRIA
+=========================== */
+
+.historia{
+
+    background:#111;
+
+}
+
+/* ===========================
+   TIMELINE
+=========================== */
+
+.timeline{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+
+    gap:30px;
+
+}
+
+/* ===========================
+   CARDS
+=========================== */
+
+.card{
+
+    background:#1b1b1b;
+
+    border-left:6px solid var(--vermelho);
+
+    padding:25px;
+
+    border-radius:12px;
+
+    transition:.4s;
+
+    box-shadow:0 8px 20px rgba(0,0,0,.4);
+
+}
+
+.card:hover{
+
+    transform:translateY(-10px);
+
+    border-left:6px solid var(--dourado);
+
+    box-shadow:0 12px 30px rgba(255,0,0,.35);
+
+}
+
+.card h3{
+
+    color:var(--dourado);
+
+    margin-bottom:15px;
+
+    font-size:28px;
+
+}
+
+.card p{
+
+    text-align:justify;
+
+    margin-bottom:15px;
+
+}
+
+.card ul{
+
+    margin-left:20px;
+
+}
+
+.card li{
+
+    margin:10px 0;
+
+}
+
+/* ===========================
+   GRID DOS CARDS
+=========================== */
+
+.cards{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+
+    gap:30px;
+
+}
+/* ===========================
+   TÍTULOS
+=========================== */
+
+.titulos{
+
+    background:
+    linear-gradient(
+    135deg,
+    #111,
+    #000
+    );
+
+}
+
+.titulos .card{
+
+    text-align:center;
+
+}
+
+.titulos i{
+
+    font-size:45px;
+
+    color:var(--dourado);
+
+    margin-bottom:20px;
+
+}
+
+.titulos h1{
+
+    font-size:55px;
+
+    color:var(--vermelho-claro);
+
+    margin:15px 0;
+
+}
+
+
+/* ===========================
+   ÍDOLOS
+=========================== */
+
+.idolos{
+
+    background:var(--preto2);
+
+}
+
+
+.idolos .card{
+
+    min-height:260px;
+
+}
+
+
+.idolos .card h3{
+
+    color:var(--vermelho-claro);
+
+    font-size:30px;
+
+}
+
+
+/* ===========================
+   MARACANÃ
+=========================== */
+
+.maracana{
+
+    background:
+
+    linear-gradient(
+    rgba(0,0,0,.8),
+    rgba(0,0,0,.8)
+    ),
+
+    url("https://images.unsplash.com/photo-1508098682722-e99c43a406b2?auto=format&fit=crop&w=1600&q=80");
+
+    background-size:cover;
+
+    background-position:center;
+
+    background-attachment:fixed;
+
+}
+
+
+.maracana p{
+
+    font-size:20px;
+
+    margin-bottom:25px;
+
+    text-align:justify;
+
+}
+
+
+/* ===========================
+   TORCIDA
+=========================== */
+
+.torcida{
+
+    background:#111;
+
+}
+
+
+.torcida p{
+
+    font-size:20px;
+
+    margin-bottom:25px;
+
+    text-align:center;
+
+}
+
+
+/* ===========================
+   CURIOSIDADES
+=========================== */
+
+.curiosidades{
+
+    background:var(--preto2);
+
+}
+
+
+.curiosidades ul{
+
+    max-width:900px;
+
+    margin:auto;
+
+    list-style:none;
+
+}
+
+
+.curiosidades li{
+
+    background:#111;
+
+    padding:20px;
+
+    margin:15px 0;
+
+    border-radius:10px;
+
+    border-left:5px solid var(--vermelho);
+
+    font-size:18px;
+
+    transition:.3s;
+
+}
+
+
+.curiosidades li:hover{
+
+    transform:translateX(10px);
+
+    border-left-color:var(--dourado);
+
+}
+
+
+
+/* ===========================
+   RODAPÉ
+=========================== */
+
+
+footer{
+
+    background:#000;
+
+    text-align:center;
+
+    padding:50px 20px;
+
+    border-top:4px solid var(--vermelho);
+
+}
+
+
+footer h2{
+
+    font-size:30px;
+
+    margin-bottom:15px;
+
+}
+
+
+footer p{
+
+    margin:10px;
+
+    color:#ccc;
+
+}
+
+
+footer hr{
+
+    border:none;
+
+    height:2px;
+
+    background:var(--vermelho);
+
+    margin:25px auto;
+
+    width:60%;
+
+}
+
+
+/* ===========================
+   BOTÃO VOLTAR AO TOPO
+=========================== */
+
+
+#topo{
+
+    position:fixed;
+
+    bottom:30px;
+
+    right:30px;
+
+    width:55px;
+
+    height:55px;
+
+    border-radius:50%;
+
+    border:none;
+
+    background:var(--vermelho);
+
+    color:white;
+
+    font-size:22px;
+
+    cursor:pointer;
+
+    display:none;
+
+    transition:.3s;
+
+    box-shadow:0 5px 15px rgba(0,0,0,.5);
+
+}
+
+
+#topo:hover{
+
+    background:var(--dourado);
+
+    color:black;
+
+    transform:scale(1.1);
+
+}
+
+
+
+/* ===========================
+   ANIMAÇÕES
+=========================== */
+
+
+@keyframes aparecer{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(50px);
+
+    }
+
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+
+.card{
+
+    animation:aparecer .8s ease;
+
+}
+
+
+
+/* ===========================
+   RESPONSIVIDADE
+=========================== */
+
+
+@media(max-width:900px){
+
+
+    nav{
+
+        flex-direction:column;
+
+    }
+
+
+    nav ul{
+
+        flex-wrap:wrap;
+
+        justify-content:center;
+
+        margin-top:15px;
+
+        gap:15px;
+
+    }
+
+
+    .banner h2{
+
+        font-size:40px;
+
+    }
+
+
+    .banner p{
+
+        font-size:18px;
+
+    }
+
+
+    section h2{
+
+        font-size:32px;
+
+    }
+
+
+}
+
+
+
+@media(max-width:600px){
+
+
+    nav h1{
+
+        font-size:25px;
+
+    }
+
+
+    nav ul{
+
+        display:none;
+
+    }
+
+
+    .container{
+
+        width:95%;
+
+    }
+
+
+    .banner{
+
+        height:90vh;
+
+    }
+
+
+    .banner h2{
+
+        font-size:32px;
+
+    }
+
+
+    .card{
+
+        padding:20px;
+
+    }
+
+
+    .titulos h1{
+
+        font-size:40px;
+
+    }
+
+
+}
+
+
+
+/* ===========================
+   EFEITOS EXTRAS
+=========================== */
+
+
+::selection{
+
+    background:var(--vermelho);
+
+    color:white;
+
+}
+
+
+::-webkit-scrollbar{
+
+    width:12px;
+
+}
+
+
+::-webkit-scrollbar-track{
+
+    background:#111;
+
+}
+
+
+::-webkit-scrollbar-thumb{
+
+    background:var(--vermelho);
+
+    border-radius:10px;
+
+}
+
+
+::-webkit-scrollbar-thumb:hover{
+
+    background:var(--dourado);
+
+}
