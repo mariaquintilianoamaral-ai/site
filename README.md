@@ -1,5 +1,5 @@
-# FLAMENGO
-# 🔴⚫ História do Clube de Regatas do Flamengo
+# 🔴⚫ História do Clube de Regatas do Flamengo 
+## link da página no github pages:https://mariaquintilianoamaral-ai.github.io/site/
 
 ![Flamengo](https://upload.wikimedia.org/wikipedia/commons/2/2a/Flamengo_braz_logo.svg)
 
@@ -110,6 +110,3 @@ O site possui:
 ✅ Efeitos de animação;  
 ✅ Navegação simples e intuitiva.
 
----
-
-# 📂 Estrutura do Projeto
